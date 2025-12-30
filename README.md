@@ -42,7 +42,7 @@ A **Retrieval-Augmented Generation (RAG)** pipeline that allows you to chat with
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/rag-document-chat.git
+git clone https://github.com/omairakapasha/rag-document-chat.git
 cd rag-document-chat
 ```
 
@@ -77,13 +77,13 @@ ollama pull nomic-embed-text
 
 ### 5. Run the application
 
-**Option A: Web UI (Recommended)**
+**Web UI (Recommended)**
 ```bash
 streamlit run app.py
 ```
 Open http://localhost:8501 in your browser
 
-**Option B: Command Line**
+**Command Line**
 ```bash
 # First, create embeddings
 python create_embeddings.py
@@ -141,7 +141,7 @@ OLLAMA_MODEL=llama3.2:1b
 
 ## 🐳 Docker Deployment
 
-### Using Docker Compose (Recommended)
+### Using Docker Compose
 
 ```bash
 docker-compose up -d
