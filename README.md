@@ -42,7 +42,7 @@ A **Retrieval-Augmented Generation (RAG)** pipeline that allows you to chat with
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/omairakapasha/rag-document-chat.git
+git clone https://github.com/omairakapasha/RAG.git
 cd rag-document-chat
 ```
 
